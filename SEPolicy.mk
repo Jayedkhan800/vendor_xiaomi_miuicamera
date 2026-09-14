@@ -4,4 +4,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-BOARD_VENDOR_SEPOLICY_DIRS += vendor/xiaomi/miuicamera/sepolicy/vendor
+PRODUCT_SYSTEM_EXT_SEPOLICY_DIRS += vendor/xiaomi/miuicamera/sepolicy/system_ext
